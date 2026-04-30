@@ -1,31 +1,40 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Clase Flask 1114</title>
-  </head>
-  <body>
-    <!--
-      Esta pagina es muy simple a proposito.
-      La idea es que el alumno pueda leerla sin perderse.
-    -->
-
-    <h1>Bienvenidos a la clase del profe Henry by Kyrbot</h1>
+    <!-- Usamos la variable 'titulo' que viene de app.py -->
+    <title>{{ titulo }}</title>
+</head>
+<body>
+    <h1>Hola, esta es mi primera página en Flask</h1>
 
     <p>
-      Si estas viendo esto, ya diste un primer paso en programacion: tu
-      aplicacion esta corriendo y Flask pudo mostrar una pagina HTML.
+        Si estás viendo esto, ya diste un primer paso en programación: tu
+        aplicación está corriendo y Flask pudo mostrar una página HTML.
     </p>
 
     <p>
-      Hoy empezamos simple, pero con una idea poderosa: cada gran programa
-      arranca con una primera linea de codigo. Este puede ser el comienzo de
-      algo enorme.
+        Hoy empezamos simple, pero con una idea poderosa: cada gran programa
+        arranca con una primera línea de código. Este puede ser el comienzo de
+        algo enorme.
     </p>
 
     <hr />
 
     <p>Primer objetivo cumplido: crear el entorno y levantar el servidor.</p>
-  </body>
+
+    <!-- Variables dinámicas integradas -->
+    <h1>Bienvenido, {{ usuario }}!</h1>
+    <p>Este es tu resumen de aprendizaje sobre Flask:</p>
+    
+    <ul>
+        {% for tema in temas %}
+            <li>{{ tema }}</li>
+        {% endfor %}
+    </ul>
+
+    <p>Estado del sistema: <strong>Activo</strong></p>
+</body>
 </html>
+
